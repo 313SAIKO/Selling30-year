@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <title>Admin - จัดการสินค้า</title>
+  <style>
+    body { font-family: 'Sarabun', sans-serif; background: #f3f3f3; padding: 20px; }
+    .container { max-width: 700px; margin: auto; background: white; padding: 30px; border-radius: 8px; box-shadow: 0 0 10px #ccc; }
+    h2 { color: #2c3e50; }
+    label { display: block; margin-top: 10px; font-weight: bold; }
+    input, select { width: 100%; padding: 8px; margin-top: 5px; border: 1px solid #ccc; border-radius: 4px; }
+    button { margin-top: 20px; padding: 10px 20px; background: #2980b9; color: white; border: none; border-radius: 5px; cursor: pointer; }
+    button:hover { background: #3498db; }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <h2>Admin - เพิ่มสินค้าใน Stock</h2>
+    <form>
+      <label>ประเภทสินค้า</label>
+      <select>
+        <option>เสื้อ</option>
+        <option>กระเป๋า</option>
+        <option>แก้ว</option>
+        <option>หมวก</option>
+        <option>ร่ม</option>
+        <option>เข็มกลัด</option>
+        <option>สมุด</option>
+        <option>ปากกา</option>
+      </select>
+
+      <label>สี</label>
+      <input type="text" placeholder="ดำ, ขาว, น้ำเงิน">
+
+      <label>ขนาด</label>
+      <input type="text" placeholder="S, M, L, XL">
+
+      <label>ราคา (บาท)</label>
+      <input type="number" placeholder="กรอกเฉพาะตัวเลข">
+
+      <label>รูปภาพสินค้า</label>
+      <input type="file">
+
+      <input type="reset" value="ล้างข้อมูล">
+
+      <button type="submit">เพิ่มสินค้า</button>
+    </form>
+  </div>
+</body>
+</html>

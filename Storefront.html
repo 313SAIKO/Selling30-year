@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <title>สั่งซื้อของที่ระลึก</title>
+  <style>
+    body { font-family: 'Sarabun', sans-serif; background: #eaf6f6; padding: 20px; }
+    .container { max-width: 700px; margin: auto; background: white; padding: 30px; border-radius: 8px; box-shadow: 0 0 10px #aaa; }
+    h2 { color: #34495e; }
+    label { display: block; margin-top: 10px; font-weight: bold; }
+    input, select, textarea { width: 100%; padding: 8px; margin-top: 5px; border: 1px solid #ccc; border-radius: 4px; }
+    button { margin-top: 20px; padding: 10px 20px; background: #16a085; color: white; border: none; border-radius: 5px; cursor: pointer; }
+    button:hover { background: #1abc9c; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h2>แบบฟอร์มสั่งซื้อของที่ระลึก 30 ปี</h2>
+    <form>
+      <label>ชื่อ-นามสกุล</label>
+      <input type="text" required>
+
+      <label>ที่อยู่สำหรับจัดส่ง</label>
+      <textarea rows="3" required></textarea>
+
+      <label>เบอร์โทรศัพท์</label>
+      <input type="tel" required>
+
+      <label>รายการสินค้าที่ต้องการ (ระบุชื่อ/จำนวน/ขนาด/สี)</label>
+      <textarea rows="4" placeholder="เช่น เสื้อ M สีขาว 2 ตัว, แก้วน้ำ 1 ใบ" required></textarea>
+
+      <label>แนบสลิปการชำระเงิน</label>
+      <input type="file" accept="image/*" required>
+
+      <label>วันที่ซื้อ</label>
+      <input type="date" required>
+
+      <label>เลือกวิธีรับสินค้า</label>
+      <select required>
+        <option>รับด้วยตัวเอง</option>
+        <option>จัดส่งทางไปรษณีย์</option>
+      </select>
+
+      <label>ช่องทางการชำระเงิน</label>
+      <select required>
+        <option>123456789 ธนาคารออมสิน</option>
+        <option>000-000-0000 พร้อมเพย์</option>
+      </select>
+
+      <button type="submit">ส่งคำสั่งซื้อ</button>
+      <input type="reset" value="ล้างข้อมูล">
+    </form>
+  </div>
+</body>
+</html>
+
